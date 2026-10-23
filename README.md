@@ -87,6 +87,8 @@ use it to deceive people in ways that harm them. You're responsible for how you 
 
 ## Credits & licence
 
+Built together by [Rishi Sangare](https://github.com/rishi-sangare) and [Vedant Lotankar](https://github.com/vedantLotankar), as a roughly 50/50 split of the work.
+
 MIT. Device communication by [idevice](https://github.com/jkcoxson/idevice) (MIT).
 Approach informed by [RouteSim](https://github.com/DasVR/RouteSim) (MIT) and
 [pymobiledevice3](https://github.com/doronz88/pymobiledevice3). StikDebug (AGPL) code is not used.
